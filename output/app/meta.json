@@ -1,37 +1,35 @@
 {
   "data_date": "2026-12-08",
-  "generated_at": "2026-12-08T10:24:57.616391+08:00",
+  "generated_at": "2026-12-09T05:32:33.817468+08:00",
   "is_fresh": true,
-  "is_trading_day": true,
-  "source_checked_at": "2026-12-08T10:24:52.434313+08:00",
-  "message": "fresh（TWSE 快照 2026-12-07 尚未更新,略過交叉比價）",
+  "is_trading_day": false,
+  "source_checked_at": "2026-12-09T05:32:26.656620+08:00",
+  "message": "今日盤未收(台北 05:32),沿用 2026-12-08",
   "twse_cross_check": {
     "ok": true,
-    "skipped": true,
-    "reason": "twse_stale",
-    "twse_date": "2026-12-07",
-    "mismatches": []
+    "reason": "before_session_close",
+    "twse_date": "2026-12-08"
   },
   "price_overlay": {
-    "applied": false,
-    "source": null,
-    "twse_date": "2026-12-07",
-    "yahoo_date": "2026-12-08",
-    "listed_filled": 0,
-    "appended_row": false,
-    "taiex_filled": false,
-    "message": "twse_not_today",
-    "tpex_date": "2026-12-07",
-    "otc_filled": 0
+    "applied": true,
+    "source": "twse",
+    "twse_date": "2026-12-08",
+    "yahoo_date": "2026-12-07",
+    "listed_filled": 1068,
+    "appended_row": true,
+    "taiex_filled": true,
+    "message": "appended",
+    "tpex_date": "2026-12-08",
+    "otc_filled": 862
   },
   "counts": {
     "rs85": 292,
-    "patterns": 30,
-    "pattern_symbols": 30,
-    "near_breakout": 16,
-    "broke_out": 5,
-    "ohlcv_symbols": 209,
-    "universe": 1969
+    "patterns": 28,
+    "pattern_symbols": 28,
+    "near_breakout": 11,
+    "broke_out": 9,
+    "ohlcv_symbols": 208,
+    "universe": 1968
   },
   "market": {
     "as_of": "2026-12-08",
@@ -39,7 +37,7 @@
     "window_start": "2026-11-25",
     "wins": 6,
     "losses": 4,
-    "pending": 12,
+    "pending": 17,
     "recovered": 1,
     "win_rate": 0.6,
     "label": "市況良好",
