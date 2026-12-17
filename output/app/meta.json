@@ -1,10 +1,10 @@
 {
   "data_date": "2026-12-17",
-  "generated_at": "2026-12-18T01:05:31.469659+08:00",
+  "generated_at": "2026-12-18T01:19:17.545355+08:00",
   "is_fresh": true,
   "is_trading_day": false,
-  "source_checked_at": "2026-12-18T01:05:25.673410+08:00",
-  "message": "今日盤未收(台北 01:05),沿用 2026-12-17",
+  "source_checked_at": "2026-12-18T01:19:06.992020+08:00",
+  "message": "今日盤未收(台北 01:19),沿用 2026-12-17",
   "twse_cross_check": {
     "ok": true,
     "reason": "before_session_close",
