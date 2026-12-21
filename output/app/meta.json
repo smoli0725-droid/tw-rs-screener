@@ -1,10 +1,10 @@
 {
   "data_date": "2026-12-21",
-  "generated_at": "2026-12-22T03:40:38.590296+08:00",
+  "generated_at": "2026-12-22T03:55:15.354805+08:00",
   "is_fresh": true,
   "is_trading_day": false,
-  "source_checked_at": "2026-12-22T03:40:29.889647+08:00",
-  "message": "今日盤未收(台北 03:40),沿用 2026-12-21",
+  "source_checked_at": "2026-12-22T03:55:07.416415+08:00",
+  "message": "今日盤未收(台北 03:55),沿用 2026-12-21",
   "twse_cross_check": {
     "ok": true,
     "reason": "before_session_close",
@@ -23,13 +23,13 @@
     "otc_filled": 874
   },
   "counts": {
-    "rs85": 292,
+    "rs85": 293,
     "patterns": 28,
     "pattern_symbols": 28,
     "near_breakout": 13,
     "broke_out": 11,
     "ohlcv_symbols": 219,
-    "universe": 1973
+    "universe": 1974
   },
   "market": {
     "as_of": "2026-12-21",
