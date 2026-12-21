@@ -1,35 +1,35 @@
 {
   "data_date": "2026-12-21",
-  "generated_at": "2026-12-22T05:32:34.385438+08:00",
+  "generated_at": "2026-12-22T05:49:17.340051+08:00",
   "is_fresh": true,
   "is_trading_day": false,
-  "source_checked_at": "2026-12-22T05:32:24.378159+08:00",
-  "message": "今日盤未收(台北 05:32),沿用 2026-12-21",
+  "source_checked_at": "2026-12-22T05:49:08.934582+08:00",
+  "message": "今日盤未收(台北 05:49),沿用 2026-12-21",
   "twse_cross_check": {
     "ok": true,
     "reason": "before_session_close",
     "twse_date": "2026-12-21"
   },
   "price_overlay": {
-    "applied": true,
-    "source": "twse",
+    "applied": false,
+    "source": null,
     "twse_date": "2026-12-21",
-    "yahoo_date": "2026-12-18",
-    "listed_filled": 1076,
-    "appended_row": true,
+    "yahoo_date": "2026-12-21",
+    "listed_filled": 0,
+    "appended_row": false,
     "taiex_filled": false,
-    "message": "appended",
+    "message": "twse_not_today",
     "tpex_date": "2026-12-21",
-    "otc_filled": 874
+    "otc_filled": 0
   },
   "counts": {
-    "rs85": 292,
+    "rs85": 293,
     "patterns": 29,
     "pattern_symbols": 29,
     "near_breakout": 14,
     "broke_out": 11,
     "ohlcv_symbols": 219,
-    "universe": 1973
+    "universe": 1974
   },
   "market": {
     "as_of": "2026-12-21",
