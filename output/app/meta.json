@@ -1,10 +1,10 @@
 {
   "data_date": "2026-12-23",
-  "generated_at": "2026-12-24T01:30:53.768630+08:00",
+  "generated_at": "2026-12-24T01:45:25.427057+08:00",
   "is_fresh": true,
   "is_trading_day": false,
-  "source_checked_at": "2026-12-24T01:30:45.230092+08:00",
-  "message": "今日盤未收(台北 01:30),沿用 2026-12-23",
+  "source_checked_at": "2026-12-24T01:45:14.962612+08:00",
+  "message": "今日盤未收(台北 01:45),沿用 2026-12-23",
   "twse_cross_check": {
     "ok": true,
     "reason": "before_session_close",
@@ -24,12 +24,12 @@
   },
   "counts": {
     "rs85": 292,
-    "patterns": 31,
-    "pattern_symbols": 31,
+    "patterns": 32,
+    "pattern_symbols": 32,
     "near_breakout": 13,
-    "broke_out": 8,
-    "ohlcv_symbols": 224,
-    "universe": 1972
+    "broke_out": 9,
+    "ohlcv_symbols": 225,
+    "universe": 1973
   },
   "market": {
     "as_of": "2026-12-23",
